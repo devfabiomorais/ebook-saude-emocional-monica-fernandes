@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Baixar e-book</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5deb3;
+            /* cor nude */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+            /* garante centralização do texto */
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            /* coloca itens em coluna */
+            align-items: center;
+            /* centraliza horizontal */
+            justify-content: center;
+            /* centraliza vertical */
+        }
+
+        .profile-pic {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+            margin-bottom: 40px;
+        }
+
+        .btn-download {
+            display: inline-block;
+            padding: 15px 40px;
+            font-size: 20px;
+            font-weight: bold;
+            color: white;
+            background-color: #ffa94d;
+            /* laranja claro */
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+            /* sombra média preta */
+            transition: transform 0.2s ease, background-color 0.3s ease;
+        }
+
+        .btn-download:hover {
+            background-color: #ff922b;
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <img src="assets/img/monica.png" alt="Foto de perfil" class="profile-pic">
+        <a href="assets/Ebook-Saude-Emocional-Monica-Fernandes.pdf" download>
+            <button class="btn-download">Baixar e-book</button>
+        </a>
+    </div>
+</body>
+
+</html>
